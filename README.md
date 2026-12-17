@@ -1,6 +1,4 @@
-<img src="header.svg" alt="Roshan Oommen Reji. AI agents that think, and wait for a person before they act." width="100%">
-
-I build operations and release agents on Kubernetes, AWS and Azure. Most of them follow one rule: the part that thinks has no power, and nothing changes until a person approves it. The names are Malayalam.
+<img src="header.svg" alt="Roshan Oommen Reji. Too curious to be bored." width="100%">
 
 ## Agents and release safety
 

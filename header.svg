@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Roshan Oommen Reji. AI agents that think, and wait for a person before they act.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Roshan Oommen Reji. Too curious to be bored.">
 <style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
 @keyframes f{to{stroke-dashoffset:-52}}.m{animation:f 2.6s linear infinite}
 @media (prefers-reduced-motion:reduce){.m{animation:none}}</style>
 <clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath><g clip-path="url(#c)"><rect width="1200" height="300" fill="#101b3d"/>
 <text x="64" y="138" font-size="52" font-weight="700" fill="#fff4dc">Roshan Oommen Reji</text>
-<text x="64" y="188" font-size="25" fill="#b9c6ec">AI agents that think, and wait for</text>
-<text x="64" y="221" font-size="25" fill="#b9c6ec">a person before they act.</text>
+<text x="64" y="194" font-size="32" fill="#ffc02e">Too curious to be bored.</text>
 <circle cx="644.2" cy="18.1" r="4.5" fill="#ff8552" opacity="0.25"/>
 <circle cx="677.0" cy="20.9" r="4.5" fill="#ff8552" opacity="0.35"/>
 <circle cx="700.8" cy="27.8" r="4.5" fill="#ff8552" opacity="0.45"/>
