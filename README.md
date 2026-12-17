@@ -20,6 +20,4 @@ I build operations and release agents on Kubernetes, AWS and Azure. Most of them
 
 ## Toolbox
 
-**Platform** &nbsp; Kubernetes · Terraform · Helm · Flux · GitHub Actions · AWS · Azure  
-**AI** &nbsp; LangGraph · Ollama · pgvector · LoRA fine-tuning · MCP  
-**Code** &nbsp; Python · TypeScript · PostgreSQL
+<img src="toolbox.svg" alt="Platform: Kubernetes, Terraform, Helm, Flux, GitHub Actions, AWS, Azure; AI: LangGraph, Ollama, pgvector, LoRA fine-tuning, MCP; Code: Python, TypeScript, PostgreSQL." width="100%">
