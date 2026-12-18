@@ -5,7 +5,7 @@
 | Project | What it does | Built with |
 |:--|:--|:--|
 | **[Kaval](https://github.com/roshanoommenreji/kaval)** · *the watch* | Watches a Kubernetes cluster and an AWS bill, works out what went wrong, and proposes a fix for approval in Slack | Python, k3s, Terraform, Flux, Postgres, Ollama |
-| **[Thalam](https://github.com/roshanoommenreji/thalam)** · *the beat* | Coordinates releases across teams and checks each one against the whole dependency graph. In active development | Python, LangGraph, Azure, Terraform, React |
+| **[Thalam](https://github.com/roshanoommenreji/thalam)** · *the beat* | Coordinates releases across teams: checks readiness, opens the Jira release and ServiceNow change, drafts release notes and watches each release after it ships. A person approves every write in Slack. In active development | Python, LangGraph, Azure, Terraform, React |
 | **[Oppu](https://github.com/roshanoommenreji/oppu)** | Sign-off for AI-written code: a person signs one exact commit in Jira, and only that commit can merge. [Watch the demo](https://www.youtube.com/watch?v=uclQoGelmr4) | TypeScript, Atlassian Forge, MCP |
 
 ## Experiments and tools
